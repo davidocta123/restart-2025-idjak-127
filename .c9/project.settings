@@ -37,11 +37,6 @@
         "@first": true
     },
     "workspace": {
-        "@folders": [
-            {
-                "name": "asam_amino_clean",
-                "path": "/asam_amino_clean"
-            }
-        ]
+        "@folders": []
     }
 }
